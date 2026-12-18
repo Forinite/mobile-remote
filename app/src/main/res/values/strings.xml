@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_description">Performs swipes and taps you schedule, captures screenshots and shows them in a floating preview.</string>
+</resources>
